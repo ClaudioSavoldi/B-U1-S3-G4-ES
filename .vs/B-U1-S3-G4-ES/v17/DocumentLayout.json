@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ClaudioSavoldi\\Desktop\\GitHub\\BACKEND\\B-U1-S3-G4-ES\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36A30262-6BC3-4C12-AC53-A79E003D2FDF}|B-U1-S3-G4-ES.csproj|c:\\users\\claudiosavoldi\\desktop\\github\\backend\\b-u1-s3-g4-es\\models\\impiego.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A30262-6BC3-4C12-AC53-A79E003D2FDF}|B-U1-S3-G4-ES.csproj|solutionrelative:models\\impiego.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A30262-6BC3-4C12-AC53-A79E003D2FDF}|B-U1-S3-G4-ES.csproj|c:\\users\\claudiosavoldi\\desktop\\github\\backend\\b-u1-s3-g4-es\\models\\impiegato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A30262-6BC3-4C12-AC53-A79E003D2FDF}|B-U1-S3-G4-ES.csproj|solutionrelative:models\\impiegato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A30262-6BC3-4C12-AC53-A79E003D2FDF}|B-U1-S3-G4-ES.csproj|c:\\users\\claudiosavoldi\\desktop\\github\\backend\\b-u1-s3-g4-es\\helpers\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A30262-6BC3-4C12-AC53-A79E003D2FDF}|B-U1-S3-G4-ES.csproj|solutionrelative:helpers\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A30262-6BC3-4C12-AC53-A79E003D2FDF}|B-U1-S3-G4-ES.csproj|c:\\users\\claudiosavoldi\\desktop\\github\\backend\\b-u1-s3-g4-es\\helpers\\enums\\ecodicidb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A30262-6BC3-4C12-AC53-A79E003D2FDF}|B-U1-S3-G4-ES.csproj|solutionrelative:helpers\\enums\\ecodicidb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A30262-6BC3-4C12-AC53-A79E003D2FDF}|B-U1-S3-G4-ES.csproj|c:\\users\\claudiosavoldi\\desktop\\github\\backend\\b-u1-s3-g4-es\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A30262-6BC3-4C12-AC53-A79E003D2FDF}|B-U1-S3-G4-ES.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Impiego.cs",
+              "DocumentMoniker": "C:\\Users\\ClaudioSavoldi\\Desktop\\GitHub\\BACKEND\\B-U1-S3-G4-ES\\Models\\Impiego.cs",
+              "RelativeDocumentMoniker": "Models\\Impiego.cs",
+              "ToolTip": "C:\\Users\\ClaudioSavoldi\\Desktop\\GitHub\\BACKEND\\B-U1-S3-G4-ES\\Models\\Impiego.cs",
+              "RelativeToolTip": "Models\\Impiego.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T14:21:27.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Impiegato.cs",
+              "DocumentMoniker": "C:\\Users\\ClaudioSavoldi\\Desktop\\GitHub\\BACKEND\\B-U1-S3-G4-ES\\Models\\Impiegato.cs",
+              "RelativeDocumentMoniker": "Models\\Impiegato.cs",
+              "ToolTip": "C:\\Users\\ClaudioSavoldi\\Desktop\\GitHub\\BACKEND\\B-U1-S3-G4-ES\\Models\\Impiegato.cs",
+              "RelativeToolTip": "Models\\Impiegato.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T14:20:47.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ECodiciDb.cs",
+              "DocumentMoniker": "C:\\Users\\ClaudioSavoldi\\Desktop\\GitHub\\BACKEND\\B-U1-S3-G4-ES\\Helpers\\Enums\\ECodiciDb.cs",
+              "RelativeDocumentMoniker": "Helpers\\Enums\\ECodiciDb.cs",
+              "ToolTip": "C:\\Users\\ClaudioSavoldi\\Desktop\\GitHub\\BACKEND\\B-U1-S3-G4-ES\\Helpers\\Enums\\ECodiciDb.cs",
+              "RelativeToolTip": "Helpers\\Enums\\ECodiciDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T14:00:32.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ClaudioSavoldi\\Desktop\\GitHub\\BACKEND\\B-U1-S3-G4-ES\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\ClaudioSavoldi\\Desktop\\GitHub\\BACKEND\\B-U1-S3-G4-ES\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T13:28:45.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DbHelper.cs",
+              "DocumentMoniker": "C:\\Users\\ClaudioSavoldi\\Desktop\\GitHub\\BACKEND\\B-U1-S3-G4-ES\\Helpers\\DbHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\DbHelper.cs",
+              "ToolTip": "C:\\Users\\ClaudioSavoldi\\Desktop\\GitHub\\BACKEND\\B-U1-S3-G4-ES\\Helpers\\DbHelper.cs",
+              "RelativeToolTip": "Helpers\\DbHelper.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAQwHIAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T13:13:00.632Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
